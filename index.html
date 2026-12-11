@@ -13,6 +13,7 @@
   form { display:flex; gap:8px; margin:18px 0 6px; }
   input { flex:1; font:inherit; padding:10px 12px; border:1px solid #D9D2C9; border-radius:10px; }
   button { font:inherit; padding:10px 16px; border:0; border-radius:10px; background:#6F4E37; color:#fff; cursor:pointer; }
+  .place { display:block; margin-top:16px; padding:12px 16px; text-align:center; border-radius:10px; background:#6F4E37; color:#fff; text-decoration:none; }
   #msg { min-height:1.5em; font-size:.95em; }
   #msg.bad { color:#B42318; } #msg.good { color:#1F845A; }
 </style>
@@ -25,6 +26,7 @@
   <form id="promo"><input id="code" placeholder="Promo code" autocomplete="off"><button>Apply</button></form>
   <div id="msg"></div>
   <div class="row total"><span>Total</span><span id="total">€26.00</span></div>
+  <a class="place" href="confirmation.html">Place order</a>
 </div>
 <script type="module">
   import { applyPromo } from './promo.js';
