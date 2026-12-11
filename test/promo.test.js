@@ -7,3 +7,14 @@ test('uppercase code gives the discount', () => {
   assert.equal(r.ok, true);
   assert.equal(r.total, 90);
 });
+
+test('lowercase and mixed-case codes are accepted', () => {
+  assert.equal(applyPromo('welcome10', 100).total, 90);
+  assert.equal(applyPromo('Welcome10', 100).total, 90);
+});
+
+test('unknown code is rejected', () => {
+  const r = applyPromo('nope', 100);
+  assert.equal(r.ok, false);
+  assert.equal(r.message, 'This code is not valid');
+});
