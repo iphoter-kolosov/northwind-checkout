@@ -1,5 +1,5 @@
 // Promo codes are stored uppercase, as the marketing team creates them.
-export const PROMO_CODES = { WELCOME10: 10, AUTUMN15: 15 };
+export const PROMO_CODES = { WELCOME10: 10, AUTUMN15: 15, WINTER20: 20 };
 
 export function applyPromo(code, subtotal) {
   const percent = PROMO_CODES[code.trim().toUpperCase()];

@@ -18,3 +18,7 @@ test('unknown code is rejected', () => {
   assert.equal(r.ok, false);
   assert.equal(r.message, 'This code is not valid');
 });
+
+test('winter campaign code gives 20%', () => {
+  assert.equal(applyPromo('winter20', 100).total, 80);
+});
